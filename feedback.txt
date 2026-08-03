@@ -1,0 +1,78 @@
+Timestamp: 2024-11-22 20:48:13
+Order: Chicago Style
+Total: Rs180
+Feedback: 
+Rating: 4
+
+Timestamp: 2024-11-22 21:45:29
+Order: Chicago Style
+Total: Rs180
+Feedback: 
+Rating: 1
+
+Timestamp: 2024-11-22 22:15:03
+Order: Chicago Style
+Total: Rs180
+Feedback: 
+Rating: 0
+
+Timestamp: 2024-11-22 22:16:17
+Order: Brick Oven Pizza
+Total: Rs200
+Feedback: g78
+Rating: 0
+
+Timestamp: 2024-11-22 22:16:30
+Order: 
+Total: Rs0
+Feedback: 
+Rating: 0
+
+Timestamp: 2024-11-22 22:22:31
+Order: Chicago Style
+Total: Rs180
+Feedback: 412rwef
+Rating: 0
+
+Timestamp: 2024-11-22 22:30:35
+Order: Chicago Style
+Total: Rs180
+Feedback: jceq8
+Rating: 0
+
+Timestamp: 2024-11-22 22:42:03
+Order: Chicago Style, White Tea
+Total: Rs225
+Feedback: fk65
+Rating: 0
+
+Timestamp: 2024-11-22 22:49:34
+Order: Turkey Burger
+Total: Rs200
+Feedback: c23
+Rating: 0
+
+Timestamp: 2024-11-22 23:16:02
+Order: Brick Oven Pizza
+Total: Rs200
+Feedback: dwq
+Rating: 0
+
+Timestamp: 2024-11-23 11:26:36
+Order: Italian Pizza
+Total: Rs230
+Feedback: 732485sqe
+Rating: 0
+
+Timestamp: 2024-11-25 07:32:06
+Order: Chicago Style, Italian Pizza
+Total: Rs410
+Feedback: 832whf
+Rating: 0
+
+Timestamp: 2024-11-25 20:38:22
+Order: Chicago Style, Brick Oven Pizza
+Total: Rs380
+Feedback: jwdisd
+Rating: 3
+

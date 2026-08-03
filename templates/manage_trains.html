@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Train</h2>
+<form method="POST">
+  <input class="form-control" name="name" placeholder="Train Name" required>
+  <input class="form-control mt-2" name="source" placeholder="Source" required>
+  <input class="form-control mt-2" name="destination" placeholder="Destination" required>
+  <input class="form-control mt-2" type="date" name="date" required>
+  <input class="form-control mt-2" type="number" name="seats" placeholder="Seats" required>
+  <button class="btn btn-primary mt-2">Add Train</button>
+</form>
+{% endblock %}

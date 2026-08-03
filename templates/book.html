@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Book Train: {{ train.name }}</h2>
+<form method="POST">
+  <input class="form-control" name="passenger_name" placeholder="Passenger Name" required>
+  <button class="btn btn-success mt-2">Confirm Booking</button>
+</form>
+{% endblock %}
